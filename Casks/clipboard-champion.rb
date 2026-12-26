@@ -1,6 +1,6 @@
 cask "clipboard-champion" do
-  version "0.1.0"
-  sha256 "42677591acdf3daf88b4af583e06abbfedbf4b1e94911d21b5c4225454e4972a"
+  version "0.1.1"
+  sha256 "1fc617029bb06377b966742a739268f24423a0fa8dd2aa177ab010e67bda6018"
 
   url "https://github.com/HAOGRE/clipboard-champion/releases/download/v#{version}/ClipboardChampion-#{version}.zip"
   name "Clipboard Champion"
