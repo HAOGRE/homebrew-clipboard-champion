@@ -7,6 +7,6 @@ cask "clipboard-champion" do
   desc "Focused, local-first clipboard manager for macOS"
   homepage "https://github.com/HAOGRE/clipboard-champion"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
   app "Clipboard Champion.app"
 end
